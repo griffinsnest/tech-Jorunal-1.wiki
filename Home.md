@@ -1,3 +1,3 @@
-# Lab 1.1 Tech Journal
-## Class Journals
+# Tech Journals
+## Class Lab Journals
 * [[NET-150 Lab 1]]
