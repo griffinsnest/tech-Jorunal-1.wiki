@@ -1,0 +1,4 @@
+## Getting to the VM
+
+***	
+To get to the Simulation mode to look only for the HTTP protocol simply follow these steps. First, make sure you are in Simulation Mode by clicking the stopwatch on the lower right of the window. Second, make sure there are no other items being filtered by clicking the **Show All/None** button in the bottom right of the Simulation Panel. Then simply make sure you are filtering for HTTP by clicking the **edit filter** button at the bottom left of the Simulation Panel and go into the MISC tab of the filter options and select **HTTPS**. After this simply go to the Laptop/computer and open up "Web Browser" on its **Desktop** tab. Then simply enter the IP address of the server and hit "go". The simulation will then capture the traffic that takes place to the server from the computer.
