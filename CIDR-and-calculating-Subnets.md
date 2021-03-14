@@ -8,3 +8,7 @@ For this lab, we are only given the number of hosts needed for each subnet. So i
 For the calculating of the addresses it is pretty simple, for each of the CIDR types there is a set space/octet in the address that is incremented by a specific amount. In the case of the Sales example given previously, it has to begin with 172.16.0.0 since it will be the first to be subnetted as it is the largest. As a /21 subnet the 3rd octet, 172.16.**0**.0 is to be incremented, and in the case of a /21 subnet the increment is 8, so the next subnet has to begin at 172.16.8.0 and this subnet ends at 172.16.7.255. For a detailed list of the CIDR and the octet increment places and amounts see the second attached photo.
 
 ![Incrementation Sheet](https://user-images.githubusercontent.com/54592260/111069814-30e95380-84a5-11eb-9a50-2c3bcf61f51f.png)
+
+Repeat these steps to find the correct addresses for each of the subnets for the rest of the network. The full calculation sheet can be seen here:
+
+![](https://user-images.githubusercontent.com/54592260/111075007-2dad9200-84bc-11eb-8313-8fda1d0b9039.png)
