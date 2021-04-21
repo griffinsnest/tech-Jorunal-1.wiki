@@ -9,6 +9,11 @@ Norton Secure VPN is a reportedly well-liked no-log VPN that uses the Open VPN p
 2. [Why You need a VPN](https://www.pcworld.com/article/3324362/why-you-need-a-vpn-norton-secure-vpn-explained.html)
 3. [Norton VPN PCMag Review](https://www.pcworld.com/article/3324362/why-you-need-a-vpn-norton-secure-vpn-explained.html)
 4. [CNET NortonVPN review](https://www.cnet.com/reviews/norton-secure-vpn-why-we-dont-recommend-this-familiar-brand-vpn-review/)
+5. [Layer 2 VPN Archetecture](https://learning.oreilly.com/library/view/layer-2-vpn/1587051680/)
+6. [Chapter 10: Assessing VPN Services](https://learning.oreilly.com/library/view/network-security-assessment/9781491911044/)
+7. [Comparing, Designing, and Deploying VPNs](https://learning.oreilly.com/library/view/comparing-designing-and/1587051796/)
+8. [VPNs Illustrated: Tunnels, VPNs, and IPsec](https://learning.oreilly.com/library/view/vpns-illustrated-tunnels/032124544X/)
+
 
 ## Outline
 
